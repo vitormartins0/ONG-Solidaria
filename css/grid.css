@@ -1,0 +1,13 @@
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--space-24)}
+.col-1{grid-column:span 1}
+.col-2{grid-column:span 2}
+.col-3{grid-column:span 3}
+.col-4{grid-column:span 4}
+.col-6{grid-column:span 6}
+.col-8{grid-column:span 8}
+.col-12{grid-column:span 12}
+
+/* helpers */
+.flex{display:flex}
+.center{align-items:center;justify-content:center}
+.stack{display:flex;flex-direction:column;gap:var(--space-16)}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Voluntários — Community Hub</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="brand"><img src="img/logo.png" alt=""><div class="title">Community Hub</div></div>
+      <nav class="nav"><ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="doacao.html">Doações</a></li>
+        <li><a href="voluntarios.html">Voluntários</a></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:var(--space-48)">
+    <h2>Cadastre-se como Voluntário</h2>
+    <div class="card" style="max-width:700px;margin-top:var(--space-24)">
+      <form id="volForm" novalidate>
+        <label>Nome completo *</label>
+        <input type="text" id="vName" required>
+
+        <label>E-mail *</label>
+        <input type="email" id="vEmail" required>
+
+        <label>Telefone *</label>
+        <input type="tel" id="telefone" required>
+
+        <label>Área de interesse *</label>
+        <select id="vArea" required>
+          <option value="">Selecione</option>
+          <option>Educação</option>
+          <option>Ação Social</option>
+          <option>Saúde</option>
+          <option>Logística</option>
+        </select>
+
+        <label>Disponibilidade (dias/horas)</label>
+        <input type="text" id="vDisp">
+
+        <button class="btn btn-primary" type="submit">Enviar</button>
+      </form>
+    </div>
+  </main>
+
+  <div class="modal-backdrop"><div class="modal" id="successModal"><h3>Cadastro recebido</h3><p>Obrigado! Em produção enviaremos confirmação por e-mail.</p><button data-modal-close>Fechar</button></div></div>
+
+  <footer class="footer"><div class="container">© 2025 Community Hub</div></footer>
+  <script src="js/scripts.js"></script>
+</body>
+</html>

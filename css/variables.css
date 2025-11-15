@@ -1,0 +1,59 @@
+:root{
+  /* Paleta (vibrante/profissional) */
+  --c-primary: #6B3CFF;
+  --c-primary-600: #4A20E6;
+  --c-primary-300: #CDBBFF;
+
+  --c-accent: #00D1B2;
+  --c-accent-600: #00A88A;
+
+  --c-warm: #FF7A3D;
+  --c-warm-600: #FF4A00;
+
+  --c-neutral-100: #ffffff;
+  --c-neutral-200: #F7F9FC;
+  --c-neutral-300: #E6EAF3;
+  --c-neutral-500: #6B7380;
+  --c-neutral-800: #17212B;
+
+  --c-success: #27AE60;
+  --c-danger: #E55353;
+  --c-warning: #F1C40F;
+
+  /* Tipografia */
+  --ff-heading: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --ff-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+
+  --fs-xxl: 56px;
+  --fs-xl: 38px;
+  --fs-lg: 26px;
+  --fs-md: 18px;
+  --fs-sm: 14px;
+  --fs-xs: 12px;
+
+  --fw-regular: 400;
+  --fw-medium: 600;
+  --fw-bold: 700;
+
+  /* Espaçamento modular */
+  --space-8: 8px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+
+  /* Breakpoints (5) */
+  --bp-xs: 480px;
+  --bp-sm: 640px;
+  --bp-md: 900px;
+  --bp-lg: 1200px;
+  --bp-xl: 1600px;
+
+  /* Layout */
+  --max-width: 1200px;
+  --radius-lg: 14px;
+  --radius-md: 10px;
+  --shadow-soft: 0 8px 30px rgba(22,27,34,0.08);
+  --shadow-strong: 0 16px 40px rgba(17,24,39,0.12);
+}

@@ -1,0 +1,10 @@
+form{background:var(--c-neutral-100);padding:var(--space-24);border-radius:12px;box-shadow:var(--shadow-soft)}
+label{display:block;margin-bottom:8px;font-weight:600;color:var(--c-neutral-800)}
+input,textarea,select{width:100%;padding:12px;border-radius:8px;border:1px solid var(--c-neutral-300);margin-bottom:var(--space-16);font-size:var(--fs-sm)}
+input:focus,textarea:focus,select:focus{border-color:var(--c-primary)}
+.form-row{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--space-16)}
+.form-row .full{grid-column:span 2}
+
+/* validation classes toggled by JS */
+.is-invalid{border-color:var(--c-danger);box-shadow:0 0 0 6px rgba(229,83,83,0.06)}
+.is-valid{border-color:var(--c-primary);box-shadow:0 0 0 6px rgba(75,48,255,0.06)}

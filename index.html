@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Community Hub — Início</title>
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <div class="brand">
+        <img src="img/logo.png" alt="Logo da organização" width="48" height="48">
+        <div class="title">Community Hub</div>
+      </div>
+
+      <nav class="nav" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+
+          <li class="dropdown">
+            <a href="projetos.html">Projetos ▾</a>
+            <div class="submenu" aria-hidden="true">
+              <a href="projetos.html#mesa">Mesa Cheia</a>
+              <a href="projetos.html#educacao">Educação</a>
+            </div>
+          </li>
+
+          <li><a href="doacao.html">Doações</a></li>
+          <li><a href="voluntarios.html">Voluntários</a></li>
+
+          <li>
+            <button class="cta header-cta btn-primary" onclick="location.href='doacao.html'">
+              Doe Agora
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" id="hambtn" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN / HERO -->
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+
+        <div class="hero-left">
+          <div class="hero-card">
+            <span class="kicker">Ação Comunitária</span>
+            <h1>Junte-se à transformação</h1>
+            
+            <p class="lead">
+              Conectamos doadores, voluntários e projetos locais com transparência,
+              metas claras e resultados mensuráveis.
+            </p>
+
+            <div class="hero-cta">
+              <button class="btn btn-primary" onclick="location.href='voluntarios.html'">
+                Seja Voluntário
+              </button>
+              <button class="btn btn-ghost" onclick="location.href='projetos.html'">
+                Nossos Projetos
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <!-- imagem com nome de arquivo válido; ajuste conforme o arquivo real -->
+          <img src="img/inicio_voluntario.png" alt="Voluntários em ação" style="width:80%;max-width:520px;border-radius:12px;box-shadow:var(--shadow-strong);" width="520">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJETOS EM DESTAQUE -->
+    <section class="container" style="margin-top:var(--space-40);">
+      <h2>Projetos em Destaque</h2>
+
+      <div class="features">
+
+        <article class="feature card">
+          <div class="card-header" style="display:flex;justify-content:space-between;align-items:center">
+            <div class="tag">Alimentação</div>
+            <span class="badge primary">Urgente</span>
+          </div>
+          <h3>Mesa Cheia</h3>
+          <p>Distribuição de cestas, oficinas de nutrição e acompanhamento familiar.</p>
+          <img src="img/mesa_cheia.png" alt="Distribuição de cestas - Mesa Cheia">
+        </article>
+
+        <article class="feature card">
+          <div class="card-header" style="display:flex;justify-content:space-between;align-items:center">
+            <div class="tag">Educação</div>
+            <span class="badge accent">Em Curso</span>
+          </div>
+          <h3>Reforço Escolar</h3>
+          <p>Aulas, biblioteca comunitária e inclusão digital.</p>
+          <img src="img/educacao.png" alt="Aulas de reforço escolar">
+        </article>
+
+        <article class="feature card">
+          <div class="card-header" style="display:flex;justify-content:space-between;align-items:center">
+            <div class="tag">Renda</div>
+            <span class="badge warn">Capacitação</span>
+          </div>
+          <h3>Mãos ao Trabalho</h3>
+          <p>Capacitação para microempreendimentos e novas oportunidades.</p>
+          <img src="img/trabalho.png" alt="Oficinas de capacitação">
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CHAMADA FINAL -->
+    <section style="margin-top:var(--space-48);padding-bottom:var(--space-48);">
+      <div class="container card" style="display:flex;justify-content:space-between;align-items:center;gap:var(--space-16)">
+        <div>
+          <h3 style="margin:0 0 6px 0">Pronto para ajudar?</h3>
+          <p class="small">Faça sua doação, torne-se voluntário ou compartilhe nossas campanhas.</p>
+        </div>
+
+        <div style="display:flex;gap:12px">
+          <button class="btn btn-primary" onclick="location.href='doacao.html'">Doar Agora</button>
+          <button class="btn btn-ghost" onclick="location.href='voluntarios.html'">Se Inscrever</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL (demo) -->
+  <div class="modal-backdrop" aria-hidden="true">
+    <div class="modal" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+      <h3 id="successTitle">Obrigado!</h3>
+      <p>Sua ação foi recebida (demo).</p>
+      <button data-modal-close>Fechar</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div>Community Hub • contato@communityhub.org</div>
+      <div>© 2025</div>
+    </div>
+  </footer>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
